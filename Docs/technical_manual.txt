@@ -1,0 +1,15 @@
+ABC Technologies Technical Manual
+
+Common Issues:
+
+Login Issue:
+Verify username and password.
+
+Installation Issue:
+Ensure Python 3.10 or higher is installed.
+
+Application Crash:
+Check system logs and restart the application.
+
+File Upload Error:
+Verify file size does not exceed 100 MB.

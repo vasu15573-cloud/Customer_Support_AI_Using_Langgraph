@@ -1,0 +1,21 @@
+ABC Technologies Pricing Guide
+
+Basic Plan:
+Price: $10/month
+Features:
+- User Management
+- Reporting Dashboard
+
+Professional Plan:
+Price: $25/month
+Features:
+- Advanced Analytics
+- API Access
+- Priority Support
+
+Enterprise Plan:
+Price: $50/month
+Features:
+- Dedicated Account Manager
+- Unlimited Users
+- Custom Integrations
